@@ -1,11 +1,12 @@
 # wakata123’s osu! beatmaps
 
-좀비랜드 사가의 두 곡을 osu!standard 풀버전 비트맵으로 만들었습니다. 각 곡은 Easy, Normal, Hard, Insane 네 난이도로 플레이할 수 있습니다.
+좀비랜드 사가와 유루유리의 세 곡을 osu!standard 풀버전 비트맵으로 만들었습니다. 각 곡은 Easy, Normal, Hard, Insane 네 난이도로 플레이할 수 있습니다.
 
 | 아티스트 | 곡 | 다운로드 |
 | --- | --- | --- |
 | フランシュシュ · Franchouchou | 追い風トラベラーズ | [Oikaze Travelers.osz](https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Oikaze-Travelers.osz) |
 | アイアンフリル · Iron Frill | ゼリーフィッシュ | [Jellyfish.osz](https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Jellyfish.osz) |
+| 七森中☆ごらく部 · Nanamori-chu Goraku-bu | とらべりんぐ | [Traveling.osz](https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Traveling.osz) |
 
 ## 플레이 방법
 
