@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" width="1440" height="340">
+<title>wakata123 / osu! beatmaps</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#170f32"/><stop offset=".5" stop-color="#351951"/><stop offset="1" stop-color="#102948"/></linearGradient>
+ <linearGradient id="pink"><stop stop-color="#ff5d9c"/><stop offset=".5" stop-color="#f99ad9"/><stop offset="1" stop-color="#7ef4f4"/></linearGradient>
+ <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#eee0ff" opacity=".17"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#ff408d" stop-opacity=".36"/><stop offset="1" stop-color="#ff408d" stop-opacity="0"/></radialGradient>
+ <clipPath id="frame"><rect width="1440" height="340" rx="32"/></clipPath>
+ <path id="spark" d="M0-18 Q2-2 16 0 Q2 2 0 18 Q-2 2-16 0 Q-2-2 0-18"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1440" height="340" fill="url(#bg)"/>
+<rect x="680" width="760" height="340" fill="url(#dots)"/>
+<ellipse cx="1030" cy="140" rx="365" ry="309" fill="url(#halo)"/>
+<path d="M-50 318C330 248 604 440 978 298S1390 90 1510 72" stroke="#ff5598" opacity=".12" stroke-width="42" fill="none"/>
+<path d="M-50 307C330 237 604 429 978 287S1390 79 1510 61" stroke="url(#pink)" opacity=".5" stroke-width="2" fill="none"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+<rect x="68" y="53" width="44" height="44" rx="13" fill="#ff639e"/>
+<path d="M81 72v8m6-15v21m7-17v13m6-9v5" stroke="white" stroke-linecap="round" stroke-width="3.5"/>
+<text x="132" y="85" font-size="28" letter-spacing="3" fill="#ffb9df">wakata123</text>
+<text x="64" y="206" font-size="111" letter-spacing="-5" fill="#fff">osu! <tspan fill="url(#pink)">beatmaps</tspan></text>
+<text x="73" y="267" font-size="22" letter-spacing="5" fill="#d8c8f0">FULL SONGS  /  STANDARD  /  JP LYRICS</text>
+<path d="M925 222Q1010 -18 1128 112T1330 190" fill="none" stroke="#fff" stroke-width="90" stroke-linecap="round" opacity=".14"/>
+<path d="M925 222Q1010 -18 1128 112T1330 190" fill="none" stroke="#170e30" stroke-width="80" stroke-linecap="round"/>
+<path d="M925 222Q1010 -18 1128 112T1330 190" fill="none" stroke="url(#pink)" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 18"/>
+<g transform="translate(925 222)"><circle r="79" fill="none" stroke="#ec418d" stroke-width="4"/><circle r="64" fill="#ec418d" stroke="white" stroke-width="7"/><circle r="53" fill="none" stroke="white" opacity=".38" stroke-width="2"/><text y="21" fill="white" text-anchor="middle" font-size="61">1</text></g><g transform="translate(1128 112)"><circle r="79" fill="none" stroke="#9a65f8" stroke-width="4"/><circle r="64" fill="#9a65f8" stroke="white" stroke-width="7"/><circle r="53" fill="none" stroke="white" opacity=".38" stroke-width="2"/><text y="21" fill="white" text-anchor="middle" font-size="61">2</text></g><g transform="translate(1330 190)"><circle r="79" fill="none" stroke="#189bb0" stroke-width="4"/><circle r="64" fill="#189bb0" stroke="white" stroke-width="7"/><circle r="53" fill="none" stroke="white" opacity=".38" stroke-width="2"/><text y="21" fill="white" text-anchor="middle" font-size="61">3</text></g><use href="#spark" transform="translate(829 76) scale(1)" fill="#ff92c9"/><use href="#spark" transform="translate(1015 46) scale(0.62)" fill="#97fbff"/><use href="#spark" transform="translate(1190 274) scale(0.92)" fill="#ffe393"/><use href="#spark" transform="translate(1397 62) scale(0.66)" fill="#ff92c9"/><use href="#spark" transform="translate(1044 225) scale(0.5)" fill="#97fbff"/><use href="#spark" transform="translate(792 260) scale(0.45)" fill="#ffe393"/><use href="#spark" transform="translate(1255 73) scale(0.45)" fill="#ff92c9"/><use href="#spark" transform="translate(713 91) scale(0.49)" fill="#97fbff"/></g></g></svg>
