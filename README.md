@@ -1,71 +1,119 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="wakata123’s osu!standard beatmaps">
+  <img src="assets/header.svg" width="100%" alt="wakata123’s osu! beatmaps · Zombie Land Saga × YuruYuri">
 </p>
 
-<p align="center"><strong>Zombie Land Saga × YuruYuri</strong>　·　4 full songs　·　17 difficulties　·　Lyrics color-coded by singer</p>
+<p align="center">
+  <strong>4 full songs</strong> · 17 osu!standard difficulties<br>Japanese lyrics color-coded by singer<br>
+  <a href="#difficulty-guide">Difficulties</a> · <a href="#listening-notes">Highlights</a> · <a href="#installation">Install</a>
+</p>
+
+Select a cover to download **all difficulties** for that song as one `.osz` file.
 
 <table>
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Oikaze-Travelers.osz"><img src="assets/oikaze.png" width="100%" alt="Franchouchou sitting by the water"></a><br>
-<strong>追い風トラベラーズ</strong><br>
-Franchouchou<br>
-<code>3:58</code> <code>171 BPM</code><br><br>
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Oikaze-Travelers.osz"><img width="85%" src="assets/oikaze-get.svg" alt="Download Oikaze Travelers"></a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Jellyfish.osz"><img src="assets/jellyfish.png" width="100%" alt="The five members of Iron Frill"></a><br>
-<strong>ゼリーフィッシュ</strong><br>
-Iron Frill<br>
-<code>4:42</code> <code>172 BPM</code><br><br>
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Jellyfish.osz"><img width="85%" src="assets/jellyfish-get.svg" alt="Download Jellyfish"></a>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Traveling.osz"><img src="assets/traveling.png" width="100%" alt="The YuruYuri cast posing in the woods"></a><br>
-<strong>とらべりんぐ</strong><br>
-Nanamori-chu Goraku-bu<br>
-<code>3:39</code> <code>185 BPM</code><br><br>
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Traveling.osz"><img width="85%" src="assets/traveling-get.svg" alt="Download Traveling"></a>
-</td>
-<td align="center" width="50%">
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/365-Ko.osz"><img src="assets/sakurako.jpg" width="100%" alt="Sakurako smiling"></a><br>
-<strong>365コ</strong><br>
-Oomuro Sakurako (CV Katou Emiri)<br>
-<code>3:10</code> <code>180 BPM</code><br><br>
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/365-Ko.osz"><img width="85%" src="assets/sakurako-get.svg" alt="Download 365 Ko"></a>
-</td>
-</tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./Oikaze-Travelers.osz?raw=true">
+        <img src="assets/oikaze.png" width="100%" alt="Franchouchou by the water">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="./Jellyfish.osz?raw=true">
+        <img src="assets/jellyfish.png" width="100%" alt="The five members of Iron Frill">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="./Oikaze-Travelers.osz?raw=true">
+        <img src="assets/oikaze-get.svg" width="100%" alt="01 · Download Oikaze Travelers (.osz)">
+      </a><br>
+      <strong>追い風トラベラーズ</strong><br>
+      <sub>Franchouchou</sub><br>
+      <code>3:58</code> <code>171 BPM</code><br>
+      <strong>2.61–5.34★</strong>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="./Jellyfish.osz?raw=true">
+        <img src="assets/jellyfish-get.svg" width="100%" alt="02 · Download Jellyfish (.osz)">
+      </a><br>
+      <strong>ゼリーフィッシュ</strong><br>
+      <sub>Iron Frill</sub><br>
+      <code>4:42</code> <code>172 BPM</code><br>
+      <strong>2.65–5.43★</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./Traveling.osz?raw=true">
+        <img src="assets/traveling.png" width="100%" alt="The YuruYuri cast in the woods">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="./365-Ko.osz?raw=true">
+        <img src="assets/sakurako.jpg" width="100%" alt="Sakurako smiling">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="./Traveling.osz?raw=true">
+        <img src="assets/traveling-get.svg" width="100%" alt="03 · Download Traveling (.osz)">
+      </a><br>
+      <strong>とらべりんぐ</strong><br>
+      <sub>Nanamori-chu Goraku-bu</sub><br>
+      <code>3:39</code> <code>185 BPM</code><br>
+      <strong>2.78–5.58★</strong>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="./365-Ko.osz?raw=true">
+        <img src="assets/sakurako-get.svg" width="100%" alt="04 · Download 365 Ko (.osz)">
+      </a><br>
+      <strong>365コ</strong><br>
+      <sub>Oomuro Sakurako (CV Katou Emiri)</sub><br>
+      <code>3:10</code> <code>180 BPM</code><br>
+      <strong>2.55–6.15★</strong>
+    </td>
+  </tr>
 </table>
 
-## ⭐ Choose your difficulty
+## Difficulty guide
 
-| Song | 🟢 Easy | 🔵 Normal | 🟠 Hard | 🟣 Insane | 🔴 Expert |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| [Oikaze Travelers](https://osu.ppy.sh/beatmapsets/2674218) | **2.61★**<br>Breeze | **3.28★**<br>Takeoff | **3.84★**<br>Tailwind | **5.34★**<br>Skybound | — |
-| Jellyfish | **2.65★**<br>Ripple | **3.20★**<br>Tide | **3.86★**<br>Current | **5.43★**<br>Abyss | — |
-| Traveling | **2.78★**<br>Stroll | **3.24★**<br>Picnic | **3.93★**<br>Trail | **5.58★**<br>Adventure | — |
-| [365 Ko](https://osu.ppy.sh/beatmapsets/2674680) | **2.55★**<br>Day One | **3.32★**<br>Promise | **4.13★**<br>Heartbeat | **5.30★**<br>365 Days | **6.15★**<br>Birthday |
+Start with **Day One** for the lowest star rating, or try **Birthday** for the only Expert map. Both are in [365 Ko](./365-Ko.osz?raw=true).
 
-Star ratings were calculated without mods using the beatmaps in this repository. Ratings may vary slightly between osu! versions.
+<table>
+  <tr><th width="180">Side A</th><th width="420"><a href="https://osu.ppy.sh/beatmapsets/2674218">Oikaze Travelers</a></th><th width="420">Jellyfish</th></tr>
+  <tr align="center"><td><strong><sub>Easy</sub></strong></td><td><strong>2.61★</strong> Breeze</td><td><strong>2.65★</strong> Ripple</td></tr>
+  <tr align="center"><td><strong><sub>Normal</sub></strong></td><td><strong>3.28★</strong> Takeoff</td><td><strong>3.20★</strong> Tide</td></tr>
+  <tr align="center"><td><strong><sub>Hard</sub></strong></td><td><strong>3.84★</strong> Tailwind</td><td><strong>3.86★</strong> Current</td></tr>
+  <tr align="center"><td><strong><sub>Insane</sub></strong></td><td><strong>5.34★</strong> Skybound</td><td><strong>5.43★</strong> Abyss</td></tr>
+  <tr><th width="180">Side B</th><th width="420">Traveling</th><th width="420"><a href="https://osu.ppy.sh/beatmapsets/2674680">365 Ko</a></th></tr>
+  <tr align="center"><td><strong><sub>Easy</sub></strong></td><td><strong>2.78★</strong> Stroll</td><td><strong>2.55★</strong> Day&nbsp;One</td></tr>
+  <tr align="center"><td><strong><sub>Normal</sub></strong></td><td><strong>3.24★</strong> Picnic</td><td><strong>3.32★</strong> Promise</td></tr>
+  <tr align="center"><td><strong><sub>Hard</sub></strong></td><td><strong>3.93★</strong> Trail</td><td><strong>4.13★</strong> Heartbeat</td></tr>
+  <tr align="center"><td><strong><sub>Insane</sub></strong></td><td><strong>5.58★</strong> Adventure</td><td><strong>5.30★</strong> 365&nbsp;Days</td></tr>
+  <tr align="center"><td><strong><sub>Expert</sub></strong></td><td>—</td><td><strong>6.15★</strong> Birthday</td></tr>
+</table>
 
-## 🎧 Map highlights
+<sub>No-mod ratings calculated with rosu-pp-py 4.0.2. Your osu! client may show slightly different values.</sub>
 
-- **Oikaze Travelers**　Watch the lyrics change color as Franchouchou switches between solos and group vocals.
-- **Jellyfish**　Follow the wave-shaped sliders through three choruses, each with its own rhythm. The jumps get wider in the final chorus.
-- **Traveling**　The closing rock-paper-scissors pattern mirrors the opening one. Around 2:28, look for Kyoko’s train sounds in green while the others talk.
-- **365 Ko**　Tap along as the digits ３・６・５ bounce to the beat. Try Birthday for wider jumps in the chorus.
+## Listening notes
 
-<img src="assets/density.svg" width="100%" alt="Hit objects per five seconds on Insane. Oikaze Travelers has 933 objects, Jellyfish has 1,066, Traveling has 903, and 365 Ko has 667.">
+- **Oikaze Travelers · 3:36** — Watch the group response appear alongside the refrain. The colors follow the singers as the parts change.
+- **Jellyfish · 3:38** — Follow the wave-shaped sliders into the third chorus. Each chorus has a different rhythm, and the last one opens up into wider jumps.
+- **Traveling · 2:28** — Look for Kyoko’s green train sounds alongside the other voices. The closing rock-paper-scissors pattern mirrors the opener.
+- **365 Ko · 0:47** — Tap along as ３・６・５ bounce to the beat. Try Birthday for wider jumps in the chorus.
 
-Each bar shows how many hit objects start in a **five-second interval** on Insane. Each slider counts once, at its head.
+### Note density on Insane
 
-## 🎮 Installation and subtitles
+<img src="assets/density.svg" width="100%" alt="Five-second counts on Insane. Skybound has 933 objects with a peak of 26, Abyss 1,066 with a peak of 29, Adventure 903 with a peak of 29, and 365 Days 667 with a peak of 24.">
 
-1. Click a song’s cover or its **Download .osz** button.
-2. Open the downloaded file in osu! and search for `wakata123` on the song selection screen.
-3. Enable **storyboards** to see Japanese lyrics and dialogue at the bottom of the screen.
+Each bar covers **five seconds**. Sliders count once, at the head. White tips mark the busiest intervals in each song.
+
+## Installation
+
+1. Select a cover or its colored download button and open the downloaded `.osz` file in osu!
+2. Search for `wakata123` on the song selection screen and choose a difficulty.
+3. Enable **storyboards** to see the Japanese lyrics and dialogue along the bottom of the screen.
 
 <details>
 <summary><strong>Credits and mapping notes</strong></summary>
@@ -73,8 +121,10 @@ Each bar shows how many hit objects start in a **five-second interval** on Insan
 - **Mapper** · wakata123
 - **Zombie Land Saga** · フランシュシュ / アイアンフリル
 - **YuruYuri** · 七森中☆ごらく部 / 大室櫻子 (CV：加藤英美里)
-- **365 Ko lyrics** · Zen Maru Gothic Black and Mochiy Pop One
-- The mapper used OpenAI Codex to design patterns, analyze timing, create lyric storyboards, and check the files. Some vocal parts were identified by ear and checked against live performances.
-- These are unofficial fan-made beatmaps. The music, lyrics, and artwork belong to their respective rights holders.
+- **365 Ko lyric fonts** · Zen Maru Gothic Black and Mochiy Pop One
+
+The mapper used OpenAI Codex to design patterns, analyze timing, create lyric storyboards, and check the files. Some vocal parts were identified by ear and checked against live performances.
+
+These are unofficial fan-made beatmaps. The music, lyrics, and artwork belong to their respective rights holders.
 
 </details>
